@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/statusBarRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#00000000"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp">
+
+    <!-- LADO IZQUIERDO: Reloj + Notificaciones -->
+    <LinearLayout
+        android:id="@+id/layoutLeft"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_alignParentStart="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- Reloj estilo One UI 9 -->
+        <TextView
+            android:id="@+id/tvClock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12:00"
+            android:textColor="#FFFFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.02"
+            android:includeFontPadding="false"/>
+
+        <!-- Separador -->
+        <Space
+            android:layout_width="6dp"
+            android:layout_height="match_parent"/>
+
+        <!-- Punto de notificaciones estilo One UI 9 -->
+        <TextView
+            android:id="@+id/tvNotificationDot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#FFFFFFFF"
+            android:textSize="18sp"
+            android:visibility="gone"
+            android:includeFontPadding="false"/>
+
+    </LinearLayout>
+
+    <!-- LADO DERECHO: Red + Batería -->
+    <LinearLayout
+        android:id="@+id/layoutRight"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_alignParentEnd="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- Tipo de red (WiFi / 4G / 5G) -->
+        <TextView
+            android:id="@+id/tvNetwork"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4G"
+            android:textColor="#FFFFFFFF"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false"/>
+
+        <!-- Separador -->
+        <Space
+            android:layout_width="5dp"
+            android:layout_height="match_parent"/>
+
+        <!-- Icono señal WiFi/datos -->
+        <ImageView
+            android:id="@+id/ivSignal"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:src="@android:drawable/ic_menu_send"
+            android:tint="#FFFFFFFF"
+            android:scaleType="fitCenter"/>
+
+        <!-- Separador -->
+        <Space
+            android:layout_width="5dp"
+            android:layout_height="match_parent"/>
+
+        <!-- Porcentaje batería estilo One UI 9 -->
+        <TextView
+            android:id="@+id/tvBattery"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="100%"
+            android:textColor="#FFFFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false"/>
+
+        <!-- Separador -->
+        <Space
+            android:layout_width="4dp"
+            android:layout_height="match_parent"/>
+
+        <!-- Icono batería -->
+        <ImageView
+            android:id="@+id/ivBattery"
+            android:layout_width="18dp"
+            android:layout_height="12dp"
+            android:src="@android:drawable/ic_lock_idle_low_battery"
+            android:tint="#FFFFFFFF"
+            android:scaleType="fitCenter"/>
+
+    </LinearLayout>
+
+</RelativeLayout>
