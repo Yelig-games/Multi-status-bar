@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="12dp"
+    android:viewportWidth="16"
+    android:viewportHeight="12">
+
+    <!-- Barra 1 (mas baja izquierda) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M1,9 L1,11 C1,11.55 1.45,12 2,12 L3,12 C3.55,12 4,11.55 4,11 L4,9 Z"/>
+
+    <!-- Barra 2 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M5,7 L5,11 C5,11.55 5.45,12 6,12 L7,12 C7.55,12 8,11.55 8,11 L8,7 Z"/>
+
+    <!-- Barra 3 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M9,5 L9,11 C9,11.55 9.45,12 10,12 L11,12 C11.55,12 12,11.55 12,11 L12,5 Z"/>
+
+    <!-- Barra 4 (mas alta derecha) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M13,2 L13,11 C13,11.55 13.45,12 14,12 L15,12 C15.55,12 16,11.55 16,11 L16,2 Z"/>
+
+</vector>
