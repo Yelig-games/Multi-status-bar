@@ -254,7 +254,7 @@ public class StatusBarService extends Service {
                     -200f);
             // Mas rigido para ocultar rapido como Samsung
             springForceHide.setStiffness(
-                    SpringForce.STIFFNESS_MEDIUM_LOW);
+        SpringForce.STIFFNESS_LOW);
             springForceHide.setDampingRatio(
                     SpringForce.DAMPING_RATIO_NO_BOUNCY);
             springAnimationHide.setSpring(springForceHide);
